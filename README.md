@@ -112,7 +112,3 @@ Este é um projeto pessoal. Se você deseja contribuir, sinta-se livre para faze
 - [Stockfish](https://stockfishchess.org/) — pelo excelente motor de xadrez
 - [python-chess](https://python-chess.readthedocs.io/) — pela fantastic biblioteca
 - [Tkinter](https://docs.python.org/3/library/tkinter.html) — pela interface gráfica
-
----
-
-**Estudante de Ciência da Computação** 🎓
